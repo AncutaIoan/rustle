@@ -1,0 +1,106 @@
+# =========================
+# Rust / Cargo
+# =========================
+
+# Compiled output
+/target/
+
+# Cargo lock (ignore for libraries, commit for binaries if you want reproducible builds)
+# Comment OUT the next line if this is a binary app and you want Cargo.lock committed
+Cargo.lock
+
+# Rustfmt backup files
+**/*.rs.bk
+
+# =========================
+# OS-generated files
+# =========================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# =========================
+# Logs & runtime artifacts
+# =========================
+
+*.log
+*.tmp
+*.pid
+
+# =========================
+# Environment / secrets
+# =========================
+
+.env
+.env.*
+
+# =========================
+# Build / coverage / profiling
+# =========================
+
+# Coverage
+*.profraw
+*.gcda
+*.gcno
+coverage/
+tarpaulin-report.html
+
+# Profiling
+perf.data*
+flamegraph.svg
+
+# =========================
+# Documentation output
+# =========================
+
+/doc/
+/docs/
+
+# =========================
+# Editor / IDE files
+# =========================
+
+# VS Code
+.vscode/
+
+# IntelliJ / CLion
+.idea/
+*.iml
+
+# Vim
+*.swp
+*.swo
+*.swn
+*.swm
+.Session.vim
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# Sublime
+*.sublime-project
+*.sublime-workspace
+
+# =========================
+# Misc
+# =========================
+
+# Backup files
+*.bak
+*.old
+
+# Temporary files
+.tmp/
+.cache/
